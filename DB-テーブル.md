@@ -1,7 +1,7 @@
 DB テーブル
 
 関係
-studentとdocumentで多対多
+studentとdocumentで1対多
 
 # student
 | column name | type        |
@@ -21,11 +21,3 @@ studentとdocumentで多対多
 | title       |  Bool       |
 | category    |  String     |
 | date        |  Date       |
-
-
-# StudentDocument
-| column name | type        |
-|:------------|------------:|
-| student_id  |  Integer    |
-| document_id |  Integer    |
-

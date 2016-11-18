@@ -18,6 +18,6 @@ studentとdocumentで1対多
 | id          |  Integer    |
 | file_name   |  String     |
 | number      |  Integer    |
-| title       |  Bool       |
+| title       |  String       |
 | category    |  String     |
 | date        |  Date       |

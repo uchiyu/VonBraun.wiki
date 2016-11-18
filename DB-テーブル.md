@@ -7,7 +7,7 @@ studentとdocumentで1対多
 | column name | type        |
 |:------------|------------:|
 | id          |  Integer    |
-| student_id  |  String     |
+| student_number  |  String     |
 | name        |  String     |
 | password    |  String     |
 | is_admin    |  Bool       |

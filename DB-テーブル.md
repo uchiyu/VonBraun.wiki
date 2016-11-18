@@ -1,8 +1,7 @@
 DB テーブル
 
 関係
-student has many document
-student has one 
+studentとdocumentで多対多
 
 # student
 | column name | type        |
